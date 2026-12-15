@@ -1,0 +1,2 @@
+# Testing and evaluation
+`apps/api/tests`: unit tests for pure algorithms, integration tests through the real HTTP app on a real Postgres. The LLM path is tested with a *scripted* fake LLM so we can assert on prompts. `apps/web/e2e`: Playwright drives the real stack. `eval/`: measures retrieval/citation/groundedness/latency/tokens/ingestion — read `eval/README.md` for what the numbers do and don't mean.

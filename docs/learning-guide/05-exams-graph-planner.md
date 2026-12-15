@@ -1,0 +1,4 @@
+# Exams, knowledge graph, planner
+- **Exams** (`services/exams.py`): generate → validate → store with answer keys hidden until submission. MCQ/true-false are graded by key; short answers by the LLM (structured JSON: score/feedback/missing; the student's text is treated as untrusted) or, offline, by key-term coverage. The timer is server-anchored (`started_at`), so refreshing can't reset it.
+- **Knowledge graph** (`services/graph.py`): concepts become the course's *topics*; flashcards, questions and mastery all attach to them, and the React Flow view lets you click a concept to see its source passages.
+- **Planner** (`services/planner.py`): a deterministic scheduler — reserve the last day for review and the day before for a mock exam, split the rest across topics by priority, interleave them. Because it is pure, tests check invariants (nothing after the exam, capacity respected, weak topics get more time).

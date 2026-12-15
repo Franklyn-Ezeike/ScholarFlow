@@ -1,0 +1,2 @@
+# Frontend
+React + Vite + Tailwind v4 with design tokens in `index.css` (one neutral scale, one accent, light/dark). `api/client.ts` is a thin typed `fetch` wrapper (types generated from OpenAPI); `api/hooks.ts` wraps every endpoint in TanStack Query hooks and invalidates the right caches after mutations. Zustand holds only auth and theme. The tutor reads the SSE stream with `lib/sse.ts`. Pages are lazy-loaded; every list has skeleton, empty and error states.

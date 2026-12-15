@@ -1,0 +1,42 @@
+{"id": "a01", "question": "What is supervised learning?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "learns a mapping from inputs to outputs using a labeled training set"}
+{"id": "a02", "question": "What is the difference between classification and regression?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "Regression predicts a continuous quantity"}
+{"id": "a03", "question": "How are the weights of linear regression chosen?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "minimize the mean squared error"}
+{"id": "a04", "question": "What is the normal equation used for?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "closed-form solution known as the normal equation"}
+{"id": "a05", "question": "Which function does logistic regression use to produce probabilities?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "sigmoid function"}
+{"id": "a06", "question": "What loss is used to train logistic regression?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "cross-entropy loss"}
+{"id": "a07", "question": "How does a decision tree choose a split?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "chooses the split that most reduces impurity"}
+{"id": "a08", "question": "What are the common impurity measures for decision trees?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "Gini impurity and entropy"}
+{"id": "a09", "question": "How does a random forest reduce variance?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "averages their votes"}
+{"id": "a10", "question": "How does gradient boosting build its trees?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "builds trees sequentially"}
+{"id": "a11", "question": "Why can accuracy be misleading?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "classes are imbalanced"}
+{"id": "a12", "question": "What is the F1 score?", "answerable": true, "gold_doc": "01_supervised_learning.md", "gold_evidence": "harmonic mean of precision and recall"}
+{"id": "a13", "question": "What is the gradient descent update rule?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "theta = theta - alpha"}
+{"id": "a14", "question": "What happens if the learning rate is too large?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "the loss can oscillate or diverge"}
+{"id": "a15", "question": "What does momentum do in optimization?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "exponentially decaying average of past gradients"}
+{"id": "a16", "question": "What is overfitting?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "fits the noise in the training data"}
+{"id": "a17", "question": "What are the symptoms of underfitting?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "performs poorly on both training and test data"}
+{"id": "a18", "question": "What components make up expected prediction error?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "bias squared, variance, and irreducible noise"}
+{"id": "a19", "question": "What is the effect of L1 regularization on weights?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "drive some weights exactly to zero"}
+{"id": "a20", "question": "What is another name for L2 regularization?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "weight decay"}
+{"id": "a21", "question": "What does dropout do?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "randomly disables units during training"}
+{"id": "a22", "question": "How does k-fold cross-validation work?", "answerable": true, "gold_doc": "02_optimization_and_generalization.md", "gold_evidence": "holding out a different fold for validation"}
+{"id": "a23", "question": "Why is ReLU the default activation function?", "answerable": true, "gold_doc": "03_neural_networks.md", "gold_evidence": "cheap to compute and does not saturate for positive inputs"}
+{"id": "a24", "question": "What causes the vanishing gradient problem?", "answerable": true, "gold_doc": "03_neural_networks.md", "gold_evidence": "saturate at large magnitudes"}
+{"id": "a25", "question": "What is the softmax function used for?", "answerable": true, "gold_doc": "03_neural_networks.md", "gold_evidence": "probability distribution"}
+{"id": "a26", "question": "What does backpropagation compute?", "answerable": true, "gold_doc": "03_neural_networks.md", "gold_evidence": "gradient of the loss with respect to every weight"}
+{"id": "a27", "question": "How do convolutional layers reduce parameters?", "answerable": true, "gold_doc": "03_neural_networks.md", "gold_evidence": "shares weights across positions"}
+{"id": "a28", "question": "How do LSTM units help recurrent networks?", "answerable": true, "gold_doc": "03_neural_networks.md", "gold_evidence": "gating mechanisms"}
+{"id": "a29", "question": "What is the Transformer architecture built from?", "answerable": true, "gold_doc": "03_neural_networks.md", "gold_evidence": "built entirely from self-attention layers"}
+{"id": "a30", "question": "How does the k-means algorithm work?", "answerable": true, "gold_doc": "04_unsupervised_learning.md", "gold_evidence": "assigned to the nearest centroid"}
+{"id": "a31", "question": "How can I choose the number of clusters k?", "answerable": true, "gold_doc": "04_unsupervised_learning.md", "gold_evidence": "elbow method"}
+{"id": "a32", "question": "What is agglomerative clustering?", "answerable": true, "gold_doc": "04_unsupervised_learning.md", "gold_evidence": "repeatedly merges the two closest clusters"}
+{"id": "a33", "question": "What does PCA find?", "answerable": true, "gold_doc": "04_unsupervised_learning.md", "gold_evidence": "orthogonal directions of maximum variance"}
+{"id": "a34", "question": "What are eigenvalues used for in PCA?", "answerable": true, "gold_doc": "04_unsupervised_learning.md", "gold_evidence": "how much variance each direction explains"}
+{"id": "a35", "question": "What is Q-learning?", "answerable": true, "gold_doc": "04_unsupervised_learning.md", "gold_evidence": "learns the value of taking each action in each state"}
+{"id": "a36", "question": "What is the goal of reinforcement learning?", "answerable": true, "gold_doc": "04_unsupervised_learning.md", "gold_evidence": "maximizes the expected cumulative reward"}
+{"id": "u01", "question": "Who won the 1998 FIFA World Cup?", "answerable": false}
+{"id": "u02", "question": "What is the capital of Australia?", "answerable": false}
+{"id": "u03", "question": "How do I bake sourdough bread?", "answerable": false}
+{"id": "u04", "question": "What is the boiling point of mercury?", "answerable": false}
+{"id": "u05", "question": "Explain the plot of Hamlet.", "answerable": false}
+{"id": "u06", "question": "What are the symptoms of the common cold?", "answerable": false}

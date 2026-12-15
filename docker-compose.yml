@@ -1,0 +1,35 @@
+# NOTE: written but NOT executed during development (Docker was unavailable on the dev machine).
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment: { POSTGRES_PASSWORD: postgres, POSTGRES_DB: scholarflow }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U postgres"], interval: 5s, retries: 10 }
+  redis:
+    image: redis:7-alpine
+  api:
+    build: ./apps/api
+    env_file: [apps/api/.env]
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:postgres@db:5432/scholarflow
+      REDIS_URL: redis://redis:6379/0
+      TASK_MODE: celery
+      STORAGE_DIR: /data/uploads
+    volumes: [uploads:/data/uploads]
+    depends_on: { db: { condition: service_healthy }, redis: { condition: service_started } }
+  worker:
+    build: ./apps/api
+    command: celery -A scholarflow.workers.celery_app worker --loglevel=info
+    env_file: [apps/api/.env]
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:postgres@db:5432/scholarflow
+      REDIS_URL: redis://redis:6379/0
+      TASK_MODE: celery
+      STORAGE_DIR: /data/uploads
+    volumes: [uploads:/data/uploads]
+    depends_on: [api]
+  web:
+    build: ./apps/web
+    ports: ["8080:80"]
+    depends_on: [api]
+volumes: { pgdata: {}, uploads: {} }

@@ -1,0 +1,319 @@
+{
+  "label": "ollama-llama3.2-3b-allminilm",
+  "config": {
+    "generator": "openai-compat:llama3.2:3b",
+    "embedder": "openai:all-minilm",
+    "llm_provider": "openai",
+    "chunk_target_tokens": 220,
+    "python": "3.12.16",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "ingestion": {
+    "documents": [
+      {
+        "file": "01_supervised_learning.md",
+        "kind": "text",
+        "bytes": 2399,
+        "units": 1,
+        "chunks": 6,
+        "wall_ms": 205.7,
+        "extract_ms": 0.5,
+        "chunk_ms": 0.7,
+        "embed_ms": 160.8,
+        "chunks_per_s": 29.2
+      },
+      {
+        "file": "02_optimization_and_generalization.md",
+        "kind": "text",
+        "bytes": 2516,
+        "units": 1,
+        "chunks": 5,
+        "wall_ms": 81.9,
+        "extract_ms": 0.2,
+        "chunk_ms": 0.5,
+        "embed_ms": 76.6,
+        "chunks_per_s": 61.1
+      },
+      {
+        "file": "03_neural_networks.md",
+        "kind": "text",
+        "bytes": 2125,
+        "units": 1,
+        "chunks": 5,
+        "wall_ms": 45.9,
+        "extract_ms": 0.2,
+        "chunk_ms": 0.4,
+        "embed_ms": 41.4,
+        "chunks_per_s": 108.9
+      },
+      {
+        "file": "04_unsupervised_learning.md",
+        "kind": "text",
+        "bytes": 1986,
+        "units": 1,
+        "chunks": 5,
+        "wall_ms": 46.2,
+        "extract_ms": 0.2,
+        "chunk_ms": 0.4,
+        "embed_ms": 41.7,
+        "chunks_per_s": 108.3
+      }
+    ],
+    "pdf": {
+      "pages": 32,
+      "chunks": 168,
+      "bytes": 63920,
+      "wall_ms": 1166.5,
+      "pages_per_s": 27.4,
+      "extract_ms": 105.6,
+      "chunk_ms": 13.1,
+      "embed_ms": 1035.8
+    },
+    "total_chunks_text": 21
+  },
+  "retrieval": {
+    "evidence_in_some_chunk": 1.0,
+    "n_answerable": 36,
+    "n_unanswerable": 6,
+    "modes": {
+      "dense": {
+        "hit@1": 0.972,
+        "hit@3": 1.0,
+        "hit@6": 1.0,
+        "mrr@6": 0.981,
+        "latency_ms_p50": 7.2,
+        "latency_ms_p95": 9.2
+      },
+      "lexical": {
+        "hit@1": 0.861,
+        "hit@3": 1.0,
+        "hit@6": 1.0,
+        "mrr@6": 0.931,
+        "latency_ms_p50": 6.9,
+        "latency_ms_p95": 7.5
+      },
+      "hybrid": {
+        "hit@1": 0.972,
+        "hit@3": 1.0,
+        "hit@6": 1.0,
+        "mrr@6": 0.986,
+        "latency_ms_p50": 7.8,
+        "latency_ms_p95": 8.5
+      }
+    },
+    "gate": {
+      "answerable_supported_rate": 1.0,
+      "unanswerable_correctly_abstained": 1.0
+    }
+  },
+  "generation": {
+    "n_answerable": 12,
+    "n_unanswerable": 3,
+    "errors": 0,
+    "gold_passage_cited_rate": 1.0,
+    "citation_precision_mean": 0.875,
+    "answers_with_no_citation": 0,
+    "groundedness_mean": 0.573,
+    "unanswerable_abstained_rate": 1.0,
+    "latency_s_p50": 5.61,
+    "latency_s_p95": 9.58,
+    "ttft_ms_p50": 2817.6,
+    "tokens_in_total": 12892,
+    "tokens_out_total": 1002,
+    "tokens_per_answer_mean": 926.3,
+    "per_question": [
+      {
+        "id": "a01",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 8.89,
+        "ttft_ms": 3289.9,
+        "in_tok": 894,
+        "out_tok": 114,
+        "groundedness": 0.5,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a02",
+        "answerable": true,
+        "n_citations": 2,
+        "wall_s": 9.79,
+        "ttft_ms": 2615.2,
+        "in_tok": 887,
+        "out_tok": 146,
+        "groundedness": 0.125,
+        "supported": true,
+        "citation_precision": 0.5,
+        "gold_cited": true
+      },
+      {
+        "id": "a03",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 6.41,
+        "ttft_ms": 3162.3,
+        "in_tok": 852,
+        "out_tok": 66,
+        "groundedness": 0.3333333333333333,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a04",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 5.61,
+        "ttft_ms": 2989.8,
+        "in_tok": 878,
+        "out_tok": 56,
+        "groundedness": 0.5,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a05",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 4.74,
+        "ttft_ms": 3096.1,
+        "in_tok": 898,
+        "out_tok": 35,
+        "groundedness": 1.0,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a06",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 4.26,
+        "ttft_ms": 3154.2,
+        "in_tok": 958,
+        "out_tok": 24,
+        "groundedness": 1.0,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a07",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 6.47,
+        "ttft_ms": 2786.8,
+        "in_tok": 807,
+        "out_tok": 75,
+        "groundedness": 0.25,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a08",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 3.21,
+        "ttft_ms": 2049.0,
+        "in_tok": 807,
+        "out_tok": 25,
+        "groundedness": 1.0,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a09",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 5.0,
+        "ttft_ms": 2817.6,
+        "in_tok": 835,
+        "out_tok": 46,
+        "groundedness": 0.5,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a10",
+        "answerable": true,
+        "n_citations": 1,
+        "wall_s": 4.0,
+        "ttft_ms": 2657.3,
+        "in_tok": 865,
+        "out_tok": 27,
+        "groundedness": 1.0,
+        "supported": true,
+        "citation_precision": 1.0,
+        "gold_cited": true
+      },
+      {
+        "id": "a11",
+        "answerable": true,
+        "n_citations": 2,
+        "wall_s": 6.53,
+        "ttft_ms": 2574.8,
+        "in_tok": 781,
+        "out_tok": 73,
+        "groundedness": 0.3333333333333333,
+        "supported": true,
+        "citation_precision": 0.5,
+        "gold_cited": true
+      },
+      {
+        "id": "a12",
+        "answerable": true,
+        "n_citations": 2,
+        "wall_s": 8.02,
+        "ttft_ms": 2790.9,
+        "in_tok": 840,
+        "out_tok": 90,
+        "groundedness": 0.3333333333333333,
+        "supported": true,
+        "citation_precision": 0.5,
+        "gold_cited": true
+      },
+      {
+        "id": "u01",
+        "answerable": false,
+        "n_citations": 0,
+        "wall_s": 4.51,
+        "ttft_ms": 2664.9,
+        "in_tok": 851,
+        "out_tok": 38,
+        "groundedness": 0.0,
+        "supported": false,
+        "abstained": true
+      },
+      {
+        "id": "u02",
+        "answerable": false,
+        "n_citations": 0,
+        "wall_s": 5.58,
+        "ttft_ms": 2977.7,
+        "in_tok": 874,
+        "out_tok": 54,
+        "groundedness": 0.0,
+        "supported": false,
+        "abstained": true
+      },
+      {
+        "id": "u03",
+        "answerable": false,
+        "n_citations": 0,
+        "wall_s": 9.58,
+        "ttft_ms": 2847.1,
+        "in_tok": 865,
+        "out_tok": 133,
+        "groundedness": 0.0,
+        "supported": false,
+        "abstained": true
+      }
+    ]
+  }
+}
